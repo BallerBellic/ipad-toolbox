@@ -2,6 +2,17 @@
 
 Unabhängige JSON-Quelle für TrollApps und Feather. Die URLs verweisen auf die Downloads der Projekte. In diesem Repository liegen weder Apps noch Zertifikate. Die Bildsymbole zeigen Projektkonten, bei Filza ein Platzhalterbild.
 
+## Medien
+
+| Anwendung | Installation | Einsatz auf dem iPad |
+| --- | --- | --- |
+| **TrollSpeed** | [TrollApps-Quelle](https://raw.githubusercontent.com/BallerBellic/ipad-toolbox/main/source.json) · [Releases](https://github.com/Lessica/TrollSpeed/releases) | Im Katalog nach TrollSpeed suchen. Die Standardversion zeigt den Netzwerkdurchsatz an. |
+| **Jellyfin Mobile** | [App Store](https://apps.apple.com/de/app/jellyfin-mobile/id1480192618) · [Server](https://jellyfin.org/downloads/) | Ab iPadOS 12.4. Nach der Installation mit der Adresse des eigenen Jellyfin-Servers verbinden. |
+| **VidHub** | [App Store](https://apps.apple.com/de/app/vidhub/id6761185000) | Ab iPadOS 16.0. Lokale Dateien oder NAS-Freigaben wiedergeben. Einige Funktionen erfordern Pro. |
+| **Dispatcharr** | [Server einrichten](https://github.com/Dispatcharr/Dispatcharr#readme) | Auf PC oder NAS betreiben. Im iPad-Browser verwalten und die Senderliste im IPTV-Player öffnen. |
+
+Die drei externen Ziele stehen auch unter `news` in der JSON-Datei. Wenn dein Client nur installierbare Apps zeigt, öffne die Links in dieser Tabelle. Die Mindestversionen beziehen sich auf die App-Store-Angaben vom 27.12.2026.
+
 ## Als Quelle verwenden
 
 Nach dem ersten erfolgreichen Actions-Lauf die Datei **source.json** auf GitHub öffnen, **Raw** wählen und die HTTPS-Adresse in TrollApps oder Feather unter **Sources → +** einfügen. Die Vorschauseite von GitHub ist keine JSON-Quelle. Vor jeder Installation Herkunft und benötigte Rechte prüfen. Updates im Katalog installieren sich nicht automatisch auf dem Gerät.
