@@ -302,5 +302,34 @@
       "minOSVersion": "14.0"
     }
   ],
-  "news": []
+  "news": [
+    {
+      "title": "Jellyfin Mobile",
+      "identifier": "media.jellyfin",
+      "caption": "iPad-App für den eigenen Jellyfin-Server. Im App Store ab iPadOS 12.4.",
+      "date": "2026-12-27",
+      "tintColor": "166D78",
+      "url": "https://apps.apple.com/de/app/jellyfin-mobile/id1480192618",
+      "notify": false
+    },
+    {
+      "title": "VidHub",
+      "identifier": "media.vidhub",
+      "caption": "Videoplayer für lokale Dateien, NAS und Medienserver. Im App Store ab iPadOS 16.0.",
+      "date": "2026-12-27",
+      "tintColor": "166D78",
+      "url": "https://apps.apple.com/de/app/vidhub/id6761185000",
+      "notify": false
+    },
+    {
+      "title": "Dispatcharr",
+      "identifier": "media.dispatcharr",
+      "caption": "IPTV und EPG zentral verwalten. Auf einem Server installieren und über den Browser bedienen.",
+      "date": "2026-12-27",
+      "tintColor": "166D78",
+      "url": "https://github.com/Dispatcharr/Dispatcharr#readme",
+      "notify": false
+    }
+  ],
+  "website": "https://github.com/BallerBellic/ipad-toolbox#medien"
 }
