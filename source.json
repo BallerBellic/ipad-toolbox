@@ -1,0 +1,275 @@
+{
+  "name": "iPad 16 • Toolbox",
+  "identifier": "org.ipad16.toolbox",
+  "subtitle": "Streaming und Werkzeuge für TrollStore",
+  "description": "Originalquellen der Projekte. Für iPadOS 16.2 zusammengestellt.",
+  "iconURL": "https://github.com/TheResonanceTeam.png?size=180",
+  "tintColor": "166D78",
+  "apps": [
+    {
+      "name": "Nightjar",
+      "bundleIdentifier": "com.butterpollo.nightjar",
+      "developerName": "RamazanKara",
+      "iconURL": "https://github.com/RamazanKara.png?size=180",
+      "screenshotURLs": [],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "8.1.5",
+          "date": "2026-12-26",
+          "size": 24117248,
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.5/nightjar-ios-8.1.5-arm64.ipa",
+          "localizedDescription": "Game-Streaming für iPhone und iPad. iOS-Paket ab Version 16."
+        }
+      ],
+      "versionDate": "2026-12-26",
+      "versionDescription": "Game-Streaming für iPhone und iPad. iOS-Paket ab Version 16.",
+      "version": "8.1.5",
+      "date": "2026-12-26",
+      "size": 24117248,
+      "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.5/nightjar-ios-8.1.5-arm64.ipa",
+      "localizedDescription": "Game-Streaming für iPhone und iPad. iOS-Paket ab Version 16."
+    },
+    {
+      "name": "YTKACE",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "itzzace",
+      "iconURL": "https://github.com/itzzace.png?size=180",
+      "screenshotURLs": [],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-12-22",
+          "size": 135266304,
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa",
+          "localizedDescription": "YouTube mit YTKACE. Ausschließlich der iOS-16-Zweig. Möglicher Konflikt mit der offiziellen YouTube-App."
+        }
+      ],
+      "versionDate": "2026-12-22",
+      "versionDescription": "YouTube mit YTKACE. Ausschließlich der iOS-16-Zweig. Möglicher Konflikt mit der offiziellen YouTube-App.",
+      "version": "1.3.1",
+      "date": "2026-12-22",
+      "size": 135266304,
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa",
+      "localizedDescription": "YouTube mit YTKACE. Ausschließlich der iOS-16-Zweig. Möglicher Konflikt mit der offiziellen YouTube-App."
+    },
+    {
+      "name": "Nuvio + IPTV",
+      "bundleIdentifier": "com.nuvio.media",
+      "developerName": "CoreyHayward",
+      "iconURL": "https://github.com/CoreyHayward.png?size=180",
+      "screenshotURLs": [],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.1.0-beta.10-build244",
+          "date": "2026-12-27",
+          "size": 104123597,
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build244/Nuvio-full-unsigned-arm64.ipa",
+          "localizedDescription": "Medienplayer für eigene Quellen. Enthält auch Beta-Builds."
+        }
+      ],
+      "versionDate": "2026-12-27",
+      "versionDescription": "Medienplayer für eigene Quellen. Enthält auch Beta-Builds.",
+      "version": "1.1.0-beta.10-build244",
+      "date": "2026-12-27",
+      "size": 104123597,
+      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build244/Nuvio-full-unsigned-arm64.ipa",
+      "localizedDescription": "Medienplayer für eigene Quellen. Enthält auch Beta-Builds."
+    },
+    {
+      "name": "BatteryInfo",
+      "bundleIdentifier": "com.developlab.batteryinfo",
+      "developerName": "DevelopCubeLab",
+      "iconURL": "https://github.com/DevelopCubeLab.png?size=180",
+      "screenshotURLs": [],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2025-07-09",
+          "size": 355467,
+          "downloadURL": "https://github.com/DevelopCubeLab/BatteryInfo/releases/download/1.2.2/com.developlab.batteryinfo_1.2.2.tipa",
+          "localizedDescription": "Akkukapazität und Ladezyklen auslesen."
+        }
+      ],
+      "versionDate": "2025-07-09",
+      "versionDescription": "Akkukapazität und Ladezyklen auslesen.",
+      "version": "1.2.2",
+      "date": "2025-07-09",
+      "size": 355467,
+      "downloadURL": "https://github.com/DevelopCubeLab/BatteryInfo/releases/download/1.2.2/com.developlab.batteryinfo_1.2.2.tipa",
+      "localizedDescription": "Akkukapazität und Ladezyklen auslesen."
+    },
+    {
+      "name": "ChargeLimiter",
+      "bundleIdentifier": "chaoge.ChargeLimiter",
+      "developerName": "lich4",
+      "iconURL": "https://github.com/lich4.png?size=180",
+      "screenshotURLs": [],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.7",
+          "date": "2024-10-09",
+          "size": 2495611,
+          "downloadURL": "https://github.com/lich4/ChargeLimiter/releases/download/1.7/ChargeLimiter_1.7.tipa",
+          "localizedDescription": "Ladegrenzen für den stationären Einsatz. Funktion am eigenen Gerät prüfen."
+        }
+      ],
+      "versionDate": "2024-10-09",
+      "versionDescription": "Ladegrenzen für den stationären Einsatz. Funktion am eigenen Gerät prüfen.",
+      "version": "1.7",
+      "date": "2024-10-09",
+      "size": 2495611,
+      "downloadURL": "https://github.com/lich4/ChargeLimiter/releases/download/1.7/ChargeLimiter_1.7.tipa",
+      "localizedDescription": "Ladegrenzen für den stationären Einsatz. Funktion am eigenen Gerät prüfen."
+    },
+    {
+      "name": "TrollSpeed",
+      "bundleIdentifier": "ch.xxtou.hudapp",
+      "developerName": "Lessica",
+      "iconURL": "https://github.com/Lessica.png?size=180",
+      "screenshotURLs": [],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.0-13",
+          "date": "2026-04-14",
+          "size": 167772,
+          "downloadURL": "https://github.com/Lessica/TrollSpeed/releases/download/v2.0-13/TrollSpeed_2.0-13.tipa",
+          "localizedDescription": "Netzwerkdurchsatz als Overlay, Standardausgabe ohne App Intents."
+        }
+      ],
+      "versionDate": "2026-04-14",
+      "versionDescription": "Netzwerkdurchsatz als Overlay, Standardausgabe ohne App Intents.",
+      "version": "2.0-13",
+      "date": "2026-04-14",
+      "size": 167772,
+      "downloadURL": "https://github.com/Lessica/TrollSpeed/releases/download/v2.0-13/TrollSpeed_2.0-13.tipa",
+      "localizedDescription": "Netzwerkdurchsatz als Overlay, Standardausgabe ohne App Intents."
+    },
+    {
+      "name": "AppStore++",
+      "bundleIdentifier": "com.cokepokes.AppStorePlus",
+      "developerName": "CokePokes",
+      "iconURL": "https://github.com/CokePokes.png?size=180",
+      "screenshotURLs": [],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.3.15-7",
+          "date": "2026-09-17",
+          "size": 11114906,
+          "downloadURL": "https://github.com/CokePokes/AppStorePlus-TrollStore/releases/download/v2.3.15-7/AppStorePlus-v2.3.15-7.tipa",
+          "localizedDescription": "Ältere verfügbare Versionen von App-Store-Apps verwalten."
+        }
+      ],
+      "versionDate": "2026-09-17",
+      "versionDescription": "Ältere verfügbare Versionen von App-Store-Apps verwalten.",
+      "version": "2.3.15-7",
+      "date": "2026-09-17",
+      "size": 11114906,
+      "downloadURL": "https://github.com/CokePokes/AppStorePlus-TrollStore/releases/download/v2.3.15-7/AppStorePlus-v2.3.15-7.tipa",
+      "localizedDescription": "Ältere verfügbare Versionen von App-Store-Apps verwalten."
+    },
+    {
+      "name": "Filza File Manager",
+      "bundleIdentifier": "com.tigisoftware.Filza",
+      "developerName": "TIGI Software",
+      "iconURL": "https://github.com/TheResonanceTeam.png?size=180",
+      "screenshotURLs": [],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "5.0.1-b8",
+          "date": "2026-11-08",
+          "size": 0,
+          "downloadURL": "https://tigisoftware.com/download/Filza_5.0.1_b8.ipa",
+          "localizedDescription": "Dateimanager. Originale TrollStore-Beta von TIGI, manuell festgelegt. Einstellungen vor Updates sichern."
+        }
+      ],
+      "versionDate": "2026-11-08",
+      "versionDescription": "Dateimanager. Originale TrollStore-Beta von TIGI, manuell festgelegt. Einstellungen vor Updates sichern.",
+      "version": "5.0.1-b8",
+      "date": "2026-11-08",
+      "size": 0,
+      "downloadURL": "https://tigisoftware.com/download/Filza_5.0.1_b8.ipa",
+      "localizedDescription": "Dateimanager. Originale TrollStore-Beta von TIGI, manuell festgelegt. Einstellungen vor Updates sichern."
+    },
+    {
+      "name": "Geranium",
+      "bundleIdentifier": "live.cclerc.geranium",
+      "developerName": "c22dev",
+      "iconURL": "https://github.com/c22dev.png?size=180",
+      "screenshotURLs": [],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.1.4",
+          "date": "2026-07-04",
+          "size": 6144655,
+          "downloadURL": "https://github.com/c22dev/Geranium/releases/download/1.1.4/Geranium.tipa",
+          "localizedDescription": "Systemwerkzeuge für TrollStore. Änderungen an Systemdiensten können die Stabilität beeinträchtigen."
+        }
+      ],
+      "versionDate": "2026-07-04",
+      "versionDescription": "Systemwerkzeuge für TrollStore. Änderungen an Systemdiensten können die Stabilität beeinträchtigen.",
+      "version": "1.1.4",
+      "date": "2026-07-04",
+      "size": 6144655,
+      "downloadURL": "https://github.com/c22dev/Geranium/releases/download/1.1.4/Geranium.tipa",
+      "localizedDescription": "Systemwerkzeuge für TrollStore. Änderungen an Systemdiensten können die Stabilität beeinträchtigen."
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "kh.crysalis.feather",
+      "developerName": "claration",
+      "iconURL": "https://github.com/claration.png?size=180",
+      "screenshotURLs": [],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-09",
+          "size": 14155776,
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "localizedDescription": "IPA-Verwaltung und Signierung mit eigenem Zertifikat."
+        }
+      ],
+      "versionDate": "2026-12-09",
+      "versionDescription": "IPA-Verwaltung und Signierung mit eigenem Zertifikat.",
+      "version": "2.10.1",
+      "date": "2026-12-09",
+      "size": 14155776,
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "localizedDescription": "IPA-Verwaltung und Signierung mit eigenem Zertifikat."
+    },
+    {
+      "name": "TrollApps",
+      "bundleIdentifier": "org.resonance.store",
+      "developerName": "TheResonanceTeam",
+      "iconURL": "https://github.com/TheResonanceTeam.png?size=180",
+      "screenshotURLs": [],
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.3",
+          "date": "2024-08-27",
+          "size": 5546967,
+          "downloadURL": "https://github.com/TheResonanceTeam/TrollApps/releases/download/2.3/org.resonance.store_2.3_082724.ipa",
+          "localizedDescription": "Quellen durchsuchen und Apps an TrollStore übergeben."
+        }
+      ],
+      "versionDate": "2024-08-27",
+      "versionDescription": "Quellen durchsuchen und Apps an TrollStore übergeben.",
+      "version": "2.3",
+      "date": "2024-08-27",
+      "size": 5546967,
+      "downloadURL": "https://github.com/TheResonanceTeam/TrollApps/releases/download/2.3/org.resonance.store_2.3_082724.ipa",
+      "localizedDescription": "Quellen durchsuchen und Apps an TrollStore übergeben."
+    }
+  ],
+  "news": []
+}

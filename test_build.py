@@ -1,0 +1,34 @@
+import unittest, io, plistlib, zipfile, json, os, tempfile
+from pathlib import Path
+from unittest.mock import patch
+import build
+
+class Tests(unittest.TestCase):
+    def test_selection(self):
+        for row in Path('apps.psv').read_text().splitlines():
+            _,repo,pattern,tag,file,day,*_=row.split('|')
+            if '/' not in repo: continue
+            def release(names,when):
+                return dict(tag_name=tag,draft=False,prerelease=repo.startswith('CoreyHayward/'),published_at=when,
+                    assets=[dict(name=n,browser_download_url='https://github.com/'+repo+'/releases/download/'+tag+'/'+n,updated_at=when,size=100) for n in names])
+            wrong=['nightjar-tvos-8.1.6-arm64.ipa','YTKACE_1.3.1_YouTube_21.51.1.ipa','TrollSpeed+AppIntents16_2.0-13.tipa','app.deb']
+            selected=list(build.candidates(repo,pattern,[release(wrong,'2027-01-01'),release(wrong+[file],day)]))
+            self.assertEqual(len(selected),1,repo)
+            self.assertTrue(selected[0][1].endswith('/'+file))
+    def test_versions(self):
+        self.assertTrue(build.supported('16.2')); self.assertFalse(build.supported('16.2.1'))
+        self.assertFalse(build.supported('17.0'))
+    def test_plist(self):
+        f=io.BytesIO()
+        with zipfile.ZipFile(f,'w') as archive:
+            archive.writestr('Payload/App.app/Info.plist',plistlib.dumps({'CFBundleIdentifier':'test.id','MinimumOSVersion':'16.0'},fmt=plistlib.FMT_BINARY))
+        self.assertEqual(build.inspect_ipa(f),('test.id','16.0'))
+    def test_failure(self):
+        cwd=os.getcwd()
+        with tempfile.TemporaryDirectory() as temp:
+            try:
+                os.chdir(temp)
+                Path('apps.psv').write_text('Demo|Demo|a.ipa|1|a.ipa|2026-01-01|1|test.id|Test')
+                with patch('build.download',side_effect=OSError('offline')),self.assertRaises(RuntimeError): build.main()
+                self.assertFalse(Path('source.json').exists())
+            finally: os.chdir(cwd)

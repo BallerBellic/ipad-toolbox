@@ -1,0 +1,11 @@
+Nightjar|RamazanKara/nightjar|nightjar-ios-*-arm64.ipa|v8.1.5|nightjar-ios-8.1.5-arm64.ipa|2026-12-26|23|com.butterpollo.nightjar|Game-Streaming für iPhone und iPad. iOS-Paket ab Version 16.
+YTKACE|itzzace/ytkace|YTKACE_*_YouTube_iOS16_*.ipa|v1.3.1|YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa|2026-12-22|129|com.google.ios.youtube|YouTube mit YTKACE. Ausschließlich der iOS-16-Zweig. Möglicher Konflikt mit der offiziellen YouTube-App.
+Nuvio + IPTV|CoreyHayward/NuvioPlusIPTV-IOS|Nuvio-full-unsigned-arm64.ipa|ios-v1.1.0-beta.10-build244|Nuvio-full-unsigned-arm64.ipa|2026-12-27|99.3|com.nuvio.media|Medienplayer für eigene Quellen. Enthält auch Beta-Builds.
+BatteryInfo|DevelopCubeLab/BatteryInfo|com.developlab.batteryinfo_*.tipa|1.2.2|com.developlab.batteryinfo_1.2.2.tipa|2025-07-09|0.339|com.developlab.batteryinfo|Akkukapazität und Ladezyklen auslesen.
+ChargeLimiter|lich4/ChargeLimiter|ChargeLimiter_*.tipa|1.7|ChargeLimiter_1.7.tipa|2024-10-09|2.38|chaoge.ChargeLimiter|Ladegrenzen für den stationären Einsatz. Funktion am eigenen Gerät prüfen.
+TrollSpeed|Lessica/TrollSpeed|TrollSpeed_*.tipa|v2.0-13|TrollSpeed_2.0-13.tipa|2026-04-14|0.16|ch.xxtou.hudapp|Netzwerkdurchsatz als Overlay, Standardausgabe ohne App Intents.
+AppStore++|CokePokes/AppStorePlus-TrollStore|AppStorePlus-*.tipa|v2.3.15-7|AppStorePlus-v2.3.15-7.tipa|2026-09-17|10.6|com.cokepokes.AppStorePlus|Ältere verfügbare Versionen von App-Store-Apps verwalten.
+Filza File Manager|TIGI Software|Filza_5.0.1_b8.ipa|5.0.1-b8|Filza_5.0.1_b8.ipa|2026-11-08|0|com.tigisoftware.Filza|Dateimanager. Originale TrollStore-Beta von TIGI, manuell festgelegt. Einstellungen vor Updates sichern.
+Geranium|c22dev/Geranium|Geranium.tipa|1.1.4|Geranium.tipa|2026-07-04|5.86|live.cclerc.geranium|Systemwerkzeuge für TrollStore. Änderungen an Systemdiensten können die Stabilität beeinträchtigen.
+Feather|claration/feather|Feather.ipa|v2.10.1|Feather.ipa|2026-12-09|13.5|kh.crysalis.feather|IPA-Verwaltung und Signierung mit eigenem Zertifikat.
+TrollApps|TheResonanceTeam/TrollApps|org.resonance.store_*.ipa|2.3|org.resonance.store_2.3_082724.ipa|2024-08-27|5.29|org.resonance.store|Quellen durchsuchen und Apps an TrollStore übergeben.
