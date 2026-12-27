@@ -92,6 +92,16 @@ def main(seed=False):
     if not seed and len(warnings)==len(result)==len(old): raise RuntimeError('Sources unavailable')
     obj=dict(name='iPad 16 • Toolbox',identifier='org.ipad16.toolbox',subtitle='Streaming und Werkzeuge für TrollStore',
         description='Originalquellen der Projekte. Für iPadOS 16.2 zusammengestellt.',iconURL='https://github.com/TheResonanceTeam.png?size=180',tintColor='166D78',apps=result,news=[])
+    # External destinations belong in news, never in the installable IPA list.
+    links = [
+        ("jellyfin", "Jellyfin Mobile", "iPad-App für den eigenen Jellyfin-Server. Im App Store ab iPadOS 12.4.", "https://apps.apple.com/de/app/jellyfin-mobile/id1480192618"),
+        ("vidhub", "VidHub", "Videoplayer für lokale Dateien, NAS und Medienserver. Im App Store ab iPadOS 16.0.", "https://apps.apple.com/de/app/vidhub/id6761185000"),
+        ("dispatcharr", "Dispatcharr", "IPTV und EPG zentral verwalten. Auf einem Server installieren und über den Browser bedienen.", "https://github.com/Dispatcharr/Dispatcharr#readme"),
+    ]
+    obj['website'] = 'https://github.com/BallerBellic/ipad-toolbox#medien'
+    obj['news'] = [dict(title=title, identifier='media.'+key, caption=caption,
+                        date='2026-12-27', tintColor='166D78', url=url, notify=False)
+                   for key, title, caption, url in links]
     tmp=target.with_suffix('.tmp')
     tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
     tmp.replace(target)
