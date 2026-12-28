@@ -56,6 +56,15 @@ def entry(name,repo,desc,bundle,tag,url,day,size,minimum=None,sha=None):
 def supported(value):
     return not value or tuple((list(map(int,value.split('.')))+[0,0])[:3]) <= (16,2,0)
 
+PLAYCOVER_EXCLUDE = {'Filza File Manager', 'Feather', 'TrollApps'}
+
+def playcover_entries(apps):
+    return [
+        dict(bundleID=a['bundleIdentifier'], name=a['name'], version=a['version'], itunesLookup='', link=a['downloadURL'])
+        for a in apps
+        if a.get('downloadURL', '').lower().endswith('.ipa') and a.get('name') not in PLAYCOVER_EXCLUDE
+    ]
+
 def main(seed=False):
     target=Path('source.json')
     old={a['name']:a for a in json.loads(target.read_text())['apps']} if target.exists() else {}
@@ -103,7 +112,11 @@ def main(seed=False):
                         date='2026-12-27', tintColor='166D78', url=url, notify=False)
                    for key, title, caption, url in links]
     tmp=target.with_suffix('.tmp')
-    tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
+    tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     tmp.replace(target)
+    pc_target=Path('playcover.json')
+    pc_tmp=pc_target.with_suffix('.tmp')
+    pc_tmp.write_text(json.dumps(playcover_entries(result),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    pc_tmp.replace(pc_target)
     print(len(result),'apps;',len(warnings),'warnings')
 if __name__=='__main__': main('--seed' in sys.argv)

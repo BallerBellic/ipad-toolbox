@@ -23,6 +23,14 @@ class Tests(unittest.TestCase):
         with zipfile.ZipFile(f,'w') as archive:
             archive.writestr('Payload/App.app/Info.plist',plistlib.dumps({'CFBundleIdentifier':'test.id','MinimumOSVersion':'16.0'},fmt=plistlib.FMT_BINARY))
         self.assertEqual(build.inspect_ipa(f),('test.id','16.0'))
+    def test_playcover_entries(self):
+        apps=[
+            dict(name='Nuvio + IPTV',bundleIdentifier='com.nuvio.iptv.app',version='1.1.0',downloadURL='https://example.com/Nuvio.ipa'),
+            dict(name='TrollSpeed',bundleIdentifier='ch.xxtou.hudapp',version='2.0',downloadURL='https://example.com/TrollSpeed.tipa'),
+            dict(name='Feather',bundleIdentifier='thewonderofyou.Feather',version='2.10.1',downloadURL='https://example.com/Feather.ipa'),
+        ]
+        entries=build.playcover_entries(apps)
+        self.assertEqual(entries,[dict(bundleID='com.nuvio.iptv.app',name='Nuvio + IPTV',version='1.1.0',itunesLookup='',link='https://example.com/Nuvio.ipa')])
     def test_failure(self):
         cwd=os.getcwd()
         with tempfile.TemporaryDirectory() as temp:
@@ -31,4 +39,5 @@ class Tests(unittest.TestCase):
                 Path('apps.psv').write_text('Demo|Demo|a.ipa|1|a.ipa|2026-01-01|1|test.id|Test')
                 with patch('build.download',side_effect=OSError('offline')),self.assertRaises(RuntimeError): build.main()
                 self.assertFalse(Path('source.json').exists())
+                self.assertFalse(Path('playcover.json').exists())
             finally: os.chdir(cwd)
