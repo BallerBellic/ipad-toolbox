@@ -27,7 +27,7 @@ def inspect_ipa(f):
         if plist.file_size>4000000: raise ValueError('plist too large')
         d=plistlib.loads(z.read(plist))
         if 'DTPlatformName' in d and d['DTPlatformName']!='iphoneos': raise ValueError('platform')
-        return d['CFBundleIdentifier'], d.get('MinimumOSVersion')
+        return d['CFBundleIdentifier'], d.get('MinimumOSVersion'), d.get('CFBundleShortVersionString')
 
 def download(url,size,digest):
     h=hashlib.sha256()
@@ -39,8 +39,8 @@ def download(url,size,digest):
         n=f.tell()
         if size and size!=n: raise ValueError('size mismatch')
         if digest and digest.startswith('sha256:') and digest!='sha256:'+h.hexdigest(): raise ValueError('digest mismatch')
-        bundle,minimum=inspect_ipa(f)
-        return bundle,minimum,n,h.hexdigest()
+        bundle,minimum,short=inspect_ipa(f)
+        return bundle,minimum,short,n,h.hexdigest()
 
 def entry(name,repo,desc,bundle,tag,url,day,size,minimum=None,sha=None):
     v=dict(version=tag.removeprefix('ios-').lstrip('v'),date=day,size=size,downloadURL=url,localizedDescription=desc)
@@ -58,16 +58,25 @@ def supported(value):
 
 PLAYCOVER_EXCLUDE = {'Filza File Manager', 'Feather', 'TrollApps'}
 
-def playcover_entries(apps):
+def playcover_entries(apps, bundle_versions=None):
+    versions = bundle_versions or {}
     return [
-        dict(bundleID=a['bundleIdentifier'], name=a['name'], version=a['version'], itunesLookup='', link=a['downloadURL'])
+        dict(
+            bundleID=a['bundleIdentifier'],
+            name=a['name'],
+            version=versions.get(a['downloadURL']) or re.sub(r'-build\d+$', '', a['version']),
+            itunesLookup='',
+            link=a['downloadURL'],
+        )
         for a in apps
         if a.get('downloadURL', '').lower().endswith('.ipa') and a.get('name') not in PLAYCOVER_EXCLUDE
     ]
 
 def main(seed=False):
     target=Path('source.json')
+    pc_target=Path('playcover.json')
     old={a['name']:a for a in json.loads(target.read_text())['apps']} if target.exists() else {}
+    bundle_versions={a['link']:a['version'] for a in json.loads(pc_target.read_text())} if pc_target.exists() else {}
     result=[]; warnings=[]
     for row in Path('apps.psv').read_text().splitlines():
         name,repo,pattern,tag,file,day,mb,bundle,desc=row.split('|')
@@ -86,11 +95,12 @@ def main(seed=False):
             for t,u,d,n,digest in choices:
                 if prior and prior['downloadURL']==u and prior['versions'][0].get('sha256') and (manual or (prior['size']==n and prior['versionDate']==d and (not digest or digest=='sha256:'+prior['versions'][0]['sha256']))):
                     result.append(prior); break
-                ident,minimum,size,sha=download(u,n,digest)
+                ident,minimum,short,size,sha=download(u,n,digest)
                 if not supported(minimum):
                     print(name,t,'requires',minimum); continue
                 if prior and prior['versions'][0].get('sha256') and prior['bundleIdentifier']!=ident:
                     raise ValueError('bundle ID changed')
+                if short: bundle_versions[u]=short
                 result.append(entry(name,repo,desc,ident,t,u,d,size,minimum,sha)); break
             else: raise ValueError('no matching release for iPadOS 16.2')
         except Exception as error:
@@ -114,9 +124,8 @@ def main(seed=False):
     tmp=target.with_suffix('.tmp')
     tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     tmp.replace(target)
-    pc_target=Path('playcover.json')
     pc_tmp=pc_target.with_suffix('.tmp')
-    pc_tmp.write_text(json.dumps(playcover_entries(result),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    pc_tmp.write_text(json.dumps(playcover_entries(result, bundle_versions),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     pc_tmp.replace(pc_target)
     print(len(result),'apps;',len(warnings),'warnings')
 if __name__=='__main__': main('--seed' in sys.argv)

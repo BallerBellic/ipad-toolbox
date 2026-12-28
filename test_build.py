@@ -21,16 +21,20 @@ class Tests(unittest.TestCase):
     def test_plist(self):
         f=io.BytesIO()
         with zipfile.ZipFile(f,'w') as archive:
-            archive.writestr('Payload/App.app/Info.plist',plistlib.dumps({'CFBundleIdentifier':'test.id','MinimumOSVersion':'16.0'},fmt=plistlib.FMT_BINARY))
-        self.assertEqual(build.inspect_ipa(f),('test.id','16.0'))
+            archive.writestr('Payload/App.app/Info.plist',plistlib.dumps({'CFBundleIdentifier':'test.id','MinimumOSVersion':'16.0','CFBundleShortVersionString':'1.2.3'},fmt=plistlib.FMT_BINARY))
+        self.assertEqual(build.inspect_ipa(f),('test.id','16.0','1.2.3'))
     def test_playcover_entries(self):
         apps=[
-            dict(name='Nuvio + IPTV',bundleIdentifier='com.nuvio.iptv.app',version='1.1.0',downloadURL='https://example.com/Nuvio.ipa'),
+            dict(name='Nuvio + IPTV',bundleIdentifier='com.nuvio.iptv.app',version='1.1.0-beta.10-build244',downloadURL='https://example.com/Nuvio.ipa'),
+            dict(name='YTKACE',bundleIdentifier='com.google.ios.youtube',version='1.3.2',downloadURL='https://example.com/YTKACE.ipa'),
             dict(name='TrollSpeed',bundleIdentifier='ch.xxtou.hudapp',version='2.0',downloadURL='https://example.com/TrollSpeed.tipa'),
             dict(name='Feather',bundleIdentifier='thewonderofyou.Feather',version='2.10.1',downloadURL='https://example.com/Feather.ipa'),
         ]
-        entries=build.playcover_entries(apps)
-        self.assertEqual(entries,[dict(bundleID='com.nuvio.iptv.app',name='Nuvio + IPTV',version='1.1.0',itunesLookup='',link='https://example.com/Nuvio.ipa')])
+        entries=build.playcover_entries(apps,{'https://example.com/YTKACE.ipa':'21.33.6'})
+        self.assertEqual(entries,[
+            dict(bundleID='com.nuvio.iptv.app',name='Nuvio + IPTV',version='1.1.0-beta.10',itunesLookup='',link='https://example.com/Nuvio.ipa'),
+            dict(bundleID='com.google.ios.youtube',name='YTKACE',version='21.33.6',itunesLookup='',link='https://example.com/YTKACE.ipa'),
+        ])
     def test_failure(self):
         cwd=os.getcwd()
         with tempfile.TemporaryDirectory() as temp:
