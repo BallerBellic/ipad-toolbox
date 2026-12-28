@@ -42,21 +42,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.3.1",
-          "date": "2026-12-22",
-          "size": 135081611,
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa",
+          "version": "1.3.2",
+          "date": "2026-12-27",
+          "size": 135166270,
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa",
           "localizedDescription": "YouTube mit YTKACE. Ausschließlich der iOS-16-Zweig. Möglicher Konflikt mit der offiziellen YouTube-App.",
           "minOSVersion": "16.0",
-          "sha256": "e0c2fb78119e30245aadb07bd378b376e3646440832b5e2b7c10ab6fca88bee9"
+          "sha256": "e3be16ead8b2b941db1ec93595ed5f7759951626aa786f6158bb989476b76290"
         }
       ],
-      "versionDate": "2026-12-22",
+      "versionDate": "2026-12-27",
       "versionDescription": "YouTube mit YTKACE. Ausschließlich der iOS-16-Zweig. Möglicher Konflikt mit der offiziellen YouTube-App.",
-      "version": "1.3.1",
-      "date": "2026-12-22",
-      "size": 135081611,
-      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa",
+      "version": "1.3.2",
+      "date": "2026-12-27",
+      "size": 135166270,
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa",
       "localizedDescription": "YouTube mit YTKACE. Ausschließlich der iOS-16-Zweig. Möglicher Konflikt mit der offiziellen YouTube-App.",
       "minOSVersion": "16.0"
     },
