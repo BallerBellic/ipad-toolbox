@@ -15,21 +15,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "8.1.6",
-          "date": "2026-12-27",
-          "size": 24458918,
-          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.6/nightjar-ios-8.1.6-arm64.ipa",
+          "version": "8.1.7",
+          "date": "2026-12-29",
+          "size": 34491712,
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.7/nightjar-ios-8.1.7-arm64.ipa",
           "localizedDescription": "Game-Streaming für iPhone und iPad. iOS-Paket ab Version 16.",
           "minOSVersion": "16.0",
-          "sha256": "a76b0ed3c3da907301100ab6e6c498b8467c9c09b36f917be6a129a02a5deda0"
+          "sha256": "ed3152ba69f7b054066ec0a55387a5375528d77877e17e3359c19bf621381e43"
         }
       ],
-      "versionDate": "2026-12-27",
+      "versionDate": "2026-12-29",
       "versionDescription": "Game-Streaming für iPhone und iPad. iOS-Paket ab Version 16.",
-      "version": "8.1.6",
-      "date": "2026-12-27",
-      "size": 24458918,
-      "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.6/nightjar-ios-8.1.6-arm64.ipa",
+      "version": "8.1.7",
+      "date": "2026-12-29",
+      "size": 34491712,
+      "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.7/nightjar-ios-8.1.7-arm64.ipa",
       "localizedDescription": "Game-Streaming für iPhone und iPad. iOS-Paket ab Version 16.",
       "minOSVersion": "16.0"
     },

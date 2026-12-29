@@ -2,9 +2,9 @@
   {
     "bundleID": "io.github.ramazankara.nightjar.ios",
     "name": "Nightjar",
-    "version": "8.1.6",
+    "version": "8.1.7",
     "itunesLookup": "",
-    "link": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.6/nightjar-ios-8.1.6-arm64.ipa"
+    "link": "https://github.com/RamazanKara/nightjar/releases/download/v8.1.7/nightjar-ios-8.1.7-arm64.ipa"
   },
   {
     "bundleID": "com.google.ios.youtube",
