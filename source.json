@@ -15,21 +15,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "8.2.1",
+          "version": "8.3.0",
           "date": "2026-12-30",
-          "size": 34680642,
-          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-ios-8.2.1-arm64.ipa",
+          "size": 37087327,
+          "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/nightjar-ios-8.3.0-arm64.ipa",
           "localizedDescription": "Game-Streaming für iPhone und iPad. iOS-Paket ab Version 16.",
           "minOSVersion": "16.0",
-          "sha256": "cca08182294d89d6812be4fa815157cfe3f07dc68ecbd6a68f7363052e631570"
+          "sha256": "624dbb5d2df99cbebc37fc0c6e5cd74b31257a457d5ad3714ad2a2a29040dae6"
         }
       ],
       "versionDate": "2026-12-30",
       "versionDescription": "Game-Streaming für iPhone und iPad. iOS-Paket ab Version 16.",
-      "version": "8.2.1",
+      "version": "8.3.0",
       "date": "2026-12-30",
-      "size": 34680642,
-      "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.2.1/nightjar-ios-8.2.1-arm64.ipa",
+      "size": 37087327,
+      "downloadURL": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/nightjar-ios-8.3.0-arm64.ipa",
       "localizedDescription": "Game-Streaming für iPhone und iPad. iOS-Paket ab Version 16.",
       "minOSVersion": "16.0"
     },
@@ -69,21 +69,21 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.1.0-beta.10-build244",
-          "date": "2026-12-27",
-          "size": 104137127,
-          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build244/Nuvio-full-unsigned-arm64.ipa",
+          "version": "1.1.0-beta.10-build253",
+          "date": "2026-12-30",
+          "size": 104935007,
+          "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build253/Nuvio-full-unsigned-arm64.ipa",
           "localizedDescription": "Medienplayer für eigene Quellen. Enthält auch Beta-Builds.",
           "minOSVersion": "16.1",
-          "sha256": "7d020682d93b455bc8e097bb57f8df2fbc02379a2b39e8aa16c0ec64ff87c66b"
+          "sha256": "67b25d9d3261bb2be8e6c03cf177bd5acfe42b79c2951612ead36a322f324374"
         }
       ],
-      "versionDate": "2026-12-27",
+      "versionDate": "2026-12-30",
       "versionDescription": "Medienplayer für eigene Quellen. Enthält auch Beta-Builds.",
-      "version": "1.1.0-beta.10-build244",
-      "date": "2026-12-27",
-      "size": 104137127,
-      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build244/Nuvio-full-unsigned-arm64.ipa",
+      "version": "1.1.0-beta.10-build253",
+      "date": "2026-12-30",
+      "size": 104935007,
+      "downloadURL": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build253/Nuvio-full-unsigned-arm64.ipa",
       "localizedDescription": "Medienplayer für eigene Quellen. Enthält auch Beta-Builds.",
       "minOSVersion": "16.1"
     },
