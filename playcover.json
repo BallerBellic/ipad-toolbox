@@ -2,9 +2,9 @@
   {
     "bundleID": "io.github.ramazankara.nightjar.ios",
     "name": "Nightjar",
-    "version": "8.3.0",
+    "version": "8.3.1",
     "itunesLookup": "",
-    "link": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.0/nightjar-ios-8.3.0-arm64.ipa"
+    "link": "https://github.com/RamazanKara/nightjar/releases/download/v8.3.1/nightjar-ios-8.3.1-arm64.ipa"
   },
   {
     "bundleID": "com.google.ios.youtube",
@@ -16,8 +16,8 @@
   {
     "bundleID": "com.nuvio.iptv.app",
     "name": "Nuvio + IPTV",
-    "version": "1.1.0-beta.10",
+    "version": "1.1.0-beta.11",
     "itunesLookup": "",
-    "link": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.10-build253/Nuvio-full-unsigned-arm64.ipa"
+    "link": "https://github.com/CoreyHayward/NuvioPlusIPTV-IOS/releases/download/ios-v1.1.0-beta.11-build254/Nuvio-full-unsigned-arm64.ipa"
   }
 ]
